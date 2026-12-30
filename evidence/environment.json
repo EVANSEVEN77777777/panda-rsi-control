@@ -1,0 +1,12 @@
+{
+  "python": "3.12.10",
+  "platform": "Windows 11 x64",
+  "packages": {
+    "pybullet": "3.2.7",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.10.0",
+    "matplotlib": "3.11.2"
+  },
+  "verification": "Existing installed environment; a clean pip installation has not been tested."
+}

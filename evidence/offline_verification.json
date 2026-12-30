@@ -1,0 +1,12 @@
+{
+  "verification_environment": "Existing Python 3.12.10 project environment; no clean installation test",
+  "snapshot_hash_check": "passed",
+  "relative_mesh_paths": "passed",
+  "pybullet_DIRECT_model_load": "passed, seven revolute joints, first effort 87 Nm, no simulation steps",
+  "offline_analyzer_exit": 0,
+  "offline_optimizer_exit": 0,
+  "recomputed_best_objective": 0.41213698489470774,
+  "archived_best_objective": 0.41213698489470774,
+  "new_control_experiments": 0,
+  "historical_round_mapping": "Reconstructed from timestamps and archived ranking, not an original runtime log"
+}

@@ -1,0 +1,85 @@
+{
+    "Kp": 119.64704138992204,
+    "Ki": 0.011169048815469897,
+    "Kd": 2.036777788451277,
+    "recommended_parameters": {
+        "Kp": 119.64704138992204,
+        "Ki": 0.011169048815469897,
+        "Kd": 2.036777788451277
+    },
+    "generated_at": "2026-12-29T19:07:28",
+    "method": "Gaussian Process + Expected Improvement + Local Trust Region",
+    "acquisition_function": "Expected Improvement",
+    "baseline_parameters": {
+        "Kp": 70.0,
+        "Ki": 0.1,
+        "Kd": 8.0
+    },
+    "baseline_metrics": {
+        "IAE": 0.007125646620113111,
+        "Overshoot_percent": 0.045659264701077694,
+        "Control_Energy": 0.045276227479535344,
+        "Final_Error": 8.044864643341754e-07,
+        "Settling_Delay": 0.13333333333333286
+    },
+    "best_historical_objective": 0.41213698489470774,
+    "best_historical_parameters": {
+        "Kp": 119.98778591,
+        "Ki": 0.0241255,
+        "Kd": 2.20114563
+    },
+    "local_search_center": {
+        "Kp": 119.98778591,
+        "Ki": 0.0241255,
+        "Kd": 2.20114563
+    },
+    "local_search_bounds": {
+        "Kp": [
+            104.98778591,
+            120.0
+        ],
+        "Ki": [
+            0.010897373178752544,
+            0.05341101389322409
+        ],
+        "Kd": [
+            2.0,
+            5.65114563
+        ]
+    },
+    "trust_radius_normalized": 0.15,
+    "expected_improvement": 1.4828545523060826e-15,
+    "predicted_objective_mean": 0.4135352785405947,
+    "predicted_objective_std": 0.00168238520443902,
+    "nearest_historical_distance_normalized": 0.12319808595334114,
+    "nearest_historical_parameters": {
+        "Kp": 107.33584465,
+        "Ki": 0.01101352,
+        "Kd": 2.12346996
+    },
+    "training_samples": 30,
+    "objective_weights": {
+        "IAE": 0.4,
+        "Overshoot_percent": 0.18,
+        "Control_Energy": 0.12,
+        "Final_Error": 0.18,
+        "Settling_Delay": 0.12
+    },
+    "final_error_reference_rad": 0.02,
+    "max_settling_delay_penalty": 2.0,
+    "search_bounds": {
+        "Kp": [
+            20.0,
+            120.0
+        ],
+        "Ki": [
+            0.01,
+            2.0
+        ],
+        "Kd": [
+            2.0,
+            25.0
+        ]
+    },
+    "status": "candidate_requires_validation"
+}

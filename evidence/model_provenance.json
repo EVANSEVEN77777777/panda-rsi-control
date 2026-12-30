@@ -1,0 +1,9 @@
+{
+  "model_source": "https://github.com/Gepetto/example-robot-data",
+  "source_commit": "d0d9098d752014aec3725b07766962acf06c5418",
+  "upstream_description": "https://github.com/frankaemika/franka_ros/tree/noetic-devel/franka_description",
+  "model_license": "Apache-2.0 (see included upstream license)",
+  "export_change": "Only mesh filenames changed from absolute cache paths to package-relative paths. Mass, inertia, joints and mesh bytes are unchanged.",
+  "original_local_urdf_sha256": "7e2eb1167d1fb85329b18dbce1e62082df257563ce9aa07252baafb30820c7bf",
+  "exported_urdf_sha256": "405777f412dea081967497014a6c06c5b693b862d1631d9c3e0f7fcce38d15b9"
+}
